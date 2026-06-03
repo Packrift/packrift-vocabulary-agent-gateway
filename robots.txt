@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packrift-vocabulary-agent-gateway.vercel.app/sitemap.xml

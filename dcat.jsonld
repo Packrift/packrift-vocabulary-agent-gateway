@@ -1,0 +1,18 @@
+{
+  "@context": "https://www.w3.org/ns/dcat.jsonld",
+  "@type": "Dataset",
+  "distribution": [
+    {
+      "@type": "Distribution",
+      "downloadURL": "https://packrift-vocabulary-agent-gateway.vercel.app/data/stats.json",
+      "mediaType": "application/json"
+    },
+    {
+      "@type": "Distribution",
+      "downloadURL": "https://packrift-vocabulary-agent-gateway.vercel.app/data/sample-search-vocabulary.jsonl",
+      "mediaType": "application/x-ndjson"
+    }
+  ],
+  "landingPage": "https://packrift-vocabulary-agent-gateway.vercel.app/",
+  "title": "Packrift Search Vocabulary Agent Gateway"
+}

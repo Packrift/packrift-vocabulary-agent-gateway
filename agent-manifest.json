@@ -1,0 +1,63 @@
+{
+  "agent_notes": "Read-only public gateway. No account, login, API key, token, password, passkey, payment, or 2FA is required to read the public files. Full term pages live at the linked Packrift Packaging Search Vocabulary Crosswalk. This is not a live checkout, ranking promise, third-party endorsement, supplier-cost disclosure, margin report, customer/order/cart/payment system, private source path, private freight source, or live availability claim.",
+  "authentication": {
+    "instructions": null,
+    "required": false,
+    "type": "none"
+  },
+  "categories": [
+    "commerce",
+    "engineering",
+    "computing"
+  ],
+  "contact": {
+    "email": "farhan@packrift.com",
+    "github": "https://github.com/Packrift",
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "description": "A compact no-auth Packrift gateway for public packaging buyer-search vocabulary mapped to approved in-stock catalog records.",
+  "documentation": "https://packrift-vocabulary-agent-gateway.vercel.app/llms.txt",
+  "endpoints": [
+    {
+      "description": "Fetch vocabulary gateway counts and source boundaries.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/stats.json",
+      "response_description": "Public JSON stats for terms, mapped products, families, product types, and source asset URLs."
+    },
+    {
+      "description": "Fetch sample public Packrift search-vocabulary term mappings.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/sample-search-vocabulary.jsonl",
+      "response_description": "Public-safe sample terms with product counts, family coverage, type coverage, representative SKUs, and source term URLs."
+    },
+    {
+      "description": "Enumerate Vocabulary Agent Gateway URLs.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/sitemap.xml",
+      "response_description": "XML sitemap containing crawlable gateway URLs."
+    }
+  ],
+  "homepage": "https://packrift-vocabulary-agent-gateway.vercel.app/",
+  "last_updated": "2026-06-02T20:02:06Z",
+  "name": "Packrift Search Vocabulary Agent Gateway",
+  "pricing": {
+    "free_tier": {
+      "queries_per_day": null,
+      "queries_per_month": null
+    },
+    "model": "free",
+    "paid_tier": null,
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "primary_category": "reference",
+  "provider": {
+    "name": "Packrift LLC",
+    "url": "https://packrift.com/"
+  },
+  "schema_version": "agentmanifest-0.3",
+  "spec_version": "agentmanifest-0.3",
+  "version": "1.0.0"
+}

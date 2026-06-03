@@ -1,0 +1,21 @@
+{
+  "boundaries": [
+    "No supplier cost, margin, customer, order, cart, payment, private source path, or live freight promise data is published.",
+    "Packrift.com remains the buying, price, and availability source of truth.",
+    "This crosswalk is not a third-party endorsement or ranking claim."
+  ],
+  "files": [
+    "/data/stats.json",
+    "/data/sample-search-vocabulary.jsonl",
+    "/agent-manifest.json",
+    "/openapi.json",
+    "/llms.txt"
+  ],
+  "full_crosswalk": "https://packrift.github.io/packaging-vocabulary/",
+  "generated_at": "2026-06-02T20:02:06Z",
+  "name": "Packrift Search Vocabulary Agent Gateway",
+  "product_count": 4852,
+  "published_term_count": 1775,
+  "sitemap_url_count": 1836,
+  "source_label": "Packrift Packaging Search Vocabulary Crosswalk"
+}

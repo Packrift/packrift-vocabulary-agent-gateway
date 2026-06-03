@@ -1,0 +1,48 @@
+# Packrift Search Vocabulary Agent Gateway
+
+Compact public gateway for the verified Packrift Packaging Search Vocabulary Crosswalk.
+
+- Gateway: https://packrift-vocabulary-agent-gateway.vercel.app/
+- Full crosswalk: https://packrift.github.io/packaging-vocabulary/
+- Public term pages represented: 1,775
+- Mapped public products represented: 4,852
+- Full-crosswalk sitemap URLs represented: 1,836
+- Stats: https://packrift-vocabulary-agent-gateway.vercel.app/data/stats.json
+- Sample JSONL: https://packrift-vocabulary-agent-gateway.vercel.app/data/sample-search-vocabulary.jsonl
+- Agent Manifest: https://packrift-vocabulary-agent-gateway.vercel.app/agent-manifest.json
+- OpenAPI: https://packrift-vocabulary-agent-gateway.vercel.app/openapi.json
+- Methodology: https://packrift-vocabulary-agent-gateway.vercel.app/methodology/
+
+Boundary: read-only public reference only. No account, login, API key, token, password, passkey, payment, or 2FA is required. No supplier cost, margin, customer, order, cart, payment, private source path, live freight quote, checkout, third-party endorsement, or ranking promise is published.
+
+## Sample Terms
+- Boxes: 1708 products, https://packrift.github.io/packaging-vocabulary/terms/boxes/
+- Corrugated Boxes: 1673 products, https://packrift.github.io/packaging-vocabulary/terms/corrugated-boxes/
+- Shipping Cartons: 1655 products, https://packrift.github.io/packaging-vocabulary/terms/shipping-cartons/
+- Cartons: 1136 products, https://packrift.github.io/packaging-vocabulary/terms/cartons/
+- Corrugated Cartons: 1136 products, https://packrift.github.io/packaging-vocabulary/terms/corrugated-cartons/
+- Cardboard: 1048 products, https://packrift.github.io/packaging-vocabulary/terms/cardboard/
+- Cardboard Boxes: 1048 products, https://packrift.github.io/packaging-vocabulary/terms/cardboard-boxes/
+- Cardboard Containers: 904 products, https://packrift.github.io/packaging-vocabulary/terms/cardboard-containers/
+- Cardboard Shipping Boxes: 904 products, https://packrift.github.io/packaging-vocabulary/terms/cardboard-shipping-boxes/
+- Shipping Container: 904 products, https://packrift.github.io/packaging-vocabulary/terms/shipping-container/
+- Storage Boxes: 886 products, https://packrift.github.io/packaging-vocabulary/terms/storage-boxes/
+- Packaging Boxes: 876 products, https://packrift.github.io/packaging-vocabulary/terms/packaging-boxes/
+- Poly Bags: 723 products, https://packrift.github.io/packaging-vocabulary/terms/poly-bags/
+- Storage Bags: 699 products, https://packrift.github.io/packaging-vocabulary/terms/storage-bags/
+- Plastic Bags: 689 products, https://packrift.github.io/packaging-vocabulary/terms/plastic-bags/
+- Kraft Boxes: 686 products, https://packrift.github.io/packaging-vocabulary/terms/kraft-boxes/
+- Brown Boxes: 685 products, https://packrift.github.io/packaging-vocabulary/terms/brown-boxes/
+- Kraft Cartons: 685 products, https://packrift.github.io/packaging-vocabulary/terms/kraft-cartons/
+- Poly Bag: 669 products, https://packrift.github.io/packaging-vocabulary/terms/poly-bag/
+- Polyethylene Bags: 653 products, https://packrift.github.io/packaging-vocabulary/terms/polyethylene-bags/
+- Brown Cartons: 646 products, https://packrift.github.io/packaging-vocabulary/terms/brown-cartons/
+- Moving Boxes: 629 products, https://packrift.github.io/packaging-vocabulary/terms/moving-boxes/
+- Brown Corrugated Cartons: 618 products, https://packrift.github.io/packaging-vocabulary/terms/brown-corrugated-cartons/
+- Kraft Corrugated Cartons: 618 products, https://packrift.github.io/packaging-vocabulary/terms/kraft-corrugated-cartons/
+- Corrugated Mailers: 597 products, https://packrift.github.io/packaging-vocabulary/terms/corrugated-mailers/
+- Die-cut Mailers: 595 products, https://packrift.github.io/packaging-vocabulary/terms/die-cut-mailers/
+- Folding Mailer: 594 products, https://packrift.github.io/packaging-vocabulary/terms/folding-mailer/
+- One-piece Mailer: 594 products, https://packrift.github.io/packaging-vocabulary/terms/one-piece-mailer/
+- Pe Bags: 594 products, https://packrift.github.io/packaging-vocabulary/terms/pe-bags/
+- Cardboard Mailer: 589 products, https://packrift.github.io/packaging-vocabulary/terms/cardboard-mailer/

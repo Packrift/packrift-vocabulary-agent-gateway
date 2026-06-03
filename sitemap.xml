@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/methodology/</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/robots.txt</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/sitemap.xml</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/llms.txt</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/llms-full.txt</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/agent-manifest.json</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/.well-known/agent-manifest.json</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/openapi.json</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/.well-known/openapi.json</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/.well-known/ai-plugin.json</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/data/stats.json</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/data/sample-search-vocabulary.jsonl</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/data/manifest.json</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/datapackage.json</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/dcat.jsonld</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/datacite.json</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/CITATION.cff</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/checksums.sha256</loc><lastmod>2026-06-02</lastmod></url>
+  <url><loc>https://packrift-vocabulary-agent-gateway.vercel.app/7d4ea0e32d6f4924b35d7b8c4e3a95f1.txt</loc><lastmod>2026-06-02</lastmod></url>
+</urlset>

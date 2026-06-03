@@ -1,0 +1,49 @@
+{
+  "boundaries": [
+    "No supplier cost, margin, customer, order, cart, payment, private source path, or live freight promise data is published.",
+    "Packrift.com remains the buying, price, and availability source of truth.",
+    "This crosswalk is not a third-party endorsement or ranking claim."
+  ],
+  "family_count": 13,
+  "full_crosswalk": "https://packrift.github.io/packaging-vocabulary/",
+  "gateway_generated_at": "2026-06-02T20:02:06Z",
+  "gateway_site": "https://packrift-vocabulary-agent-gateway.vercel.app",
+  "generated_at": "2026-06-01T21:47:18Z",
+  "host": "packrift.github.io",
+  "min_products_for_term_page": 5,
+  "product_count": 4852,
+  "product_type_count": 24,
+  "published_term_count": 1775,
+  "site": "https://packrift.github.io/packaging-vocabulary",
+  "sitemap_url_count": 1836,
+  "source": "Packrift public catalog-control snapshot, filtered to approved in-stock public-safe rows",
+  "title": "Packrift Packaging Search Vocabulary Crosswalk",
+  "top_families": {
+    "boxes": 25100,
+    "labels": 9051,
+    "mailers": 30770,
+    "other": 224,
+    "packing_list_envelopes": 744,
+    "poly_bags": 37876,
+    "shrink_film": 35,
+    "strapping": 534,
+    "stretch_film": 650,
+    "tags": 1189,
+    "tape": 4611,
+    "void_fill": 1430
+  },
+  "top_product_types": {
+    "Bags - Poly": 39507,
+    "Bins, Shelving & Storage": 2926,
+    "Boxes - Corrugated": 23719,
+    "Boxes - Mailers": 21165,
+    "Envelopes & Mailers": 7862,
+    "Labels": 2166,
+    "Mailing Tubes": 3952,
+    "Packing List Envelopes": 744,
+    "Papers, Newsprint & Tissue": 1245,
+    "Stretch Film": 645,
+    "Tags": 1930,
+    "Tape": 4596
+  }
+}

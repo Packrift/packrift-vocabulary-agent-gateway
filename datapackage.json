@@ -1,0 +1,18 @@
+{
+  "homepage": "https://packrift-vocabulary-agent-gateway.vercel.app/",
+  "name": "packrift-vocabulary-agent-gateway",
+  "profile": "data-package",
+  "resources": [
+    {
+      "format": "json",
+      "name": "stats",
+      "path": "data/stats.json"
+    },
+    {
+      "format": "jsonl",
+      "name": "sample-search-vocabulary",
+      "path": "data/sample-search-vocabulary.jsonl"
+    }
+  ],
+  "title": "Packrift Search Vocabulary Agent Gateway"
+}

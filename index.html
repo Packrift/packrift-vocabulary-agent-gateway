@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Packrift Search Vocabulary Agent Gateway</title>
+  <meta name="description" content="A compact Packrift agent gateway for public packaging buyer-search vocabulary mapped to approved in-stock catalog records.">
+  <link rel="canonical" href="https://packrift-vocabulary-agent-gateway.vercel.app/">
+  <link rel="alternate" type="text/plain" href="https://packrift-vocabulary-agent-gateway.vercel.app/llms.txt">
+  <link rel="alternate" type="application/json" href="https://packrift-vocabulary-agent-gateway.vercel.app/agent-manifest.json">
+  <link rel="alternate" type="application/json" href="https://packrift-vocabulary-agent-gateway.vercel.app/openapi.json">
+  <style>
+    :root { color-scheme: light; --ink:#1b252d; --muted:#52606c; --line:#d8dde4; --bg:#f7f8f9; --panel:#fff; --accent:#2b6f6a; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+    header, main, footer { max-width:1120px; margin:0 auto; padding:28px; }
+    header { padding-top:42px; }
+    h1 { font-size:34px; line-height:1.08; margin:0 0 12px; letter-spacing:0; }
+    h2 { font-size:21px; margin:0 0 12px; }
+    p { color:var(--muted); max-width:850px; }
+    a { color:var(--accent); }
+    .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:24px 0; }
+    .stat { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:14px; min-height:82px; }
+    .stat strong { display:block; font-size:26px; color:var(--ink); }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .links a { border:1px solid var(--line); border-radius:6px; padding:8px 10px; background:#fff; text-decoration:none; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px; margin:20px 0; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; border-bottom:1px solid var(--line); padding:8px; vertical-align:top; }
+    th { color:#2e3b46; }
+    @media (max-width:760px) { header, main, footer { padding:20px; } .stats, .grid { grid-template-columns:1fr; } h1 { font-size:28px; } table { font-size:13px; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Packrift Search Vocabulary Agent Gateway","description":"Compact Packrift gateway for public packaging buyer-language search vocabulary mapped to Packrift catalog families, product types, term pages, and representative SKUs.","url":"https://packrift-vocabulary-agent-gateway.vercel.app/","creator":{"@type":"Organization","name":"Packrift LLC","url":"https://packrift.com/"},"isBasedOn":"https://packrift.github.io/packaging-vocabulary/","dateModified":"2026-06-02T20:02:06Z","variableMeasured":["search vocabulary term","mapped product count","catalog family","product type","representative SKU"],"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://packrift-vocabulary-agent-gateway.vercel.app/data/stats.json"},{"@type":"DataDownload","encodingFormat":"application/x-ndjson","contentUrl":"https://packrift-vocabulary-agent-gateway.vercel.app/data/sample-search-vocabulary.jsonl"},{"@type":"DataDownload","encodingFormat":"text/html","contentUrl":"https://packrift.github.io/packaging-vocabulary/"}],"measurementTechnique":"Static mapping from public-safe Packrift catalog-control fields and normalized packaging search phrases."}</script>
+</head>
+<body>
+  <header>
+    <h1>Packrift Search Vocabulary Agent Gateway</h1>
+    <p>Compact host-level gateway for the verified Packrift Packaging Search Vocabulary Crosswalk. It helps agents and crawlers connect buyer phrases like corrugated boxes, bubble mailers, and shipping cartons to public Packrift term pages without duplicating the full 1,836-URL crosswalk.</p>
+    <div class="links">
+      <a href="https://packrift.github.io/packaging-vocabulary/">Full crosswalk</a>
+      <a href="/llms.txt">llms.txt</a>
+      <a href="/agent-manifest.json">Agent Manifest</a>
+      <a href="/openapi.json">OpenAPI</a>
+      <a href="/data/stats.json">Stats JSON</a>
+      <a href="/data/sample-search-vocabulary.jsonl">Sample JSONL</a>
+    </div>
+  </header>
+  <main>
+    <div class="stats">
+      <div class="stat"><strong>1,775</strong>public term pages</div>
+      <div class="stat"><strong>4,852</strong>mapped public products</div>
+      <div class="stat"><strong>13</strong>catalog families</div>
+      <div class="stat"><strong>1,836</strong>full-crosswalk URLs</div>
+    </div>
+    <section class="panel">
+      <h2>High-Coverage Terms</h2>
+      <table><thead><tr><th>Term</th><th>Products</th><th>Families</th><th>Types</th><th>Sample SKUs</th></tr></thead><tbody><tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/boxes/">Boxes</a></td><td>1,708</td><td>3</td><td>4</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/corrugated-boxes/">Corrugated Boxes</a></td><td>1,673</td><td>3</td><td>3</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/shipping-cartons/">Shipping Cartons</a></td><td>1,655</td><td>3</td><td>3</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/cartons/">Cartons</a></td><td>1,136</td><td>3</td><td>3</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/corrugated-cartons/">Corrugated Cartons</a></td><td>1,136</td><td>3</td><td>3</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/cardboard/">Cardboard</a></td><td>1,048</td><td>1</td><td>1</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/cardboard-boxes/">Cardboard Boxes</a></td><td>1,048</td><td>1</td><td>1</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/cardboard-containers/">Cardboard Containers</a></td><td>904</td><td>1</td><td>1</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/cardboard-shipping-boxes/">Cardboard Shipping Boxes</a></td><td>904</td><td>1</td><td>1</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/shipping-container/">Shipping Container</a></td><td>904</td><td>1</td><td>1</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/storage-boxes/">Storage Boxes</a></td><td>886</td><td>1</td><td>1</td><td>644, 655, 654, 664, 754</td></tr>
+<tr><td><a href="https://packrift.github.io/packaging-vocabulary/terms/packaging-boxes/">Packaging Boxes</a></td><td>876</td><td>1</td><td>1</td><td>644, 655, 654, 664, 754</td></tr></tbody></table>
+    </section>
+    <section class="grid">
+      <div class="panel"><h2>Family Coverage</h2><table><tr><th>Poly Bags</th><td>37,876</td></tr>
+<tr><th>Mailers</th><td>30,770</td></tr>
+<tr><th>Boxes</th><td>25,100</td></tr>
+<tr><th>Labels</th><td>9,051</td></tr>
+<tr><th>Tape</th><td>4,611</td></tr>
+<tr><th>Void Fill</th><td>1,430</td></tr>
+<tr><th>Tags</th><td>1,189</td></tr>
+<tr><th>Packing List Envelopes</th><td>744</td></tr>
+<tr><th>Stretch Film</th><td>650</td></tr>
+<tr><th>Strapping</th><td>534</td></tr>
+<tr><th>Other</th><td>224</td></tr>
+<tr><th>Shrink Film</th><td>35</td></tr></table></div>
+      <div class="panel"><h2>Product-Type Coverage</h2><table><tr><th>Bags - Poly</th><td>39,507</td></tr>
+<tr><th>Boxes - Corrugated</th><td>23,719</td></tr>
+<tr><th>Boxes - Mailers</th><td>21,165</td></tr>
+<tr><th>Envelopes &amp; Mailers</th><td>7,862</td></tr>
+<tr><th>Tape</th><td>4,596</td></tr>
+<tr><th>Mailing Tubes</th><td>3,952</td></tr>
+<tr><th>Bins, Shelving &amp; Storage</th><td>2,926</td></tr>
+<tr><th>Labels</th><td>2,166</td></tr>
+<tr><th>Tags</th><td>1,930</td></tr>
+<tr><th>Papers, Newsprint &amp; Tissue</th><td>1,245</td></tr>
+<tr><th>Packing List Envelopes</th><td>744</td></tr>
+<tr><th>Stretch Film</th><td>645</td></tr></table></div>
+    </section>
+    <section>
+      <h2>Boundary</h2>
+      <p>This gateway is a static public vocabulary reference. It is not a live checkout, ranking promise, third-party endorsement, supplier-cost disclosure, margin report, customer/order/cart/payment system, or private freight source. Packrift.com remains the source of truth for live buying, price, and availability.</p>
+    </section>
+  </main>
+  <footer><p>Generated 2026-06-02T20:02:06Z from the verified Packrift Packaging Search Vocabulary Crosswalk.</p></footer>
+</body>
+</html>
